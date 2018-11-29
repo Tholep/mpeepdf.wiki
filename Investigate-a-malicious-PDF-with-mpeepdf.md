@@ -5,7 +5,7 @@ mpeepdf.py [option] PDFFile
 
 Example: mpeepdf.py -fl test.pdf
 
-![Run mpeepdf](images/peepdf_fl_option.png)
+![Run mpeepdf](images/peepdf_fl_option.jpeg)
 
 **All options:**
 
