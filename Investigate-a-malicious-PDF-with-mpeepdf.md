@@ -42,18 +42,44 @@ Example: mpeepdf.py -fl -w test.html test.pdf
 
 -v, --version -- Shows program's version number.
 
--x XMLPATH, --xml=XMLPATH -- Exports the document information in XML format.
+-x, XMLPATH, --xml=XMLPATH -- Exports the document information in XML format.
 
--j JSONPATH, --json=JSONPATH -- Exports the document information in JSON format.
+-j, JSONPATH, --json=JSONPATH -- Exports the document information in JSON format.
                         
--w HTMLPATH, --html=HTMLPATH -- Exports the document information in JSON format.
+-w, HTMLPATH, --html=HTMLPATH -- Exports the document information in JSON format.
                         
--C COMMANDS, --command=COMMANDS -- Specifies a command from the interactive console to be executed.
+-C, COMMANDS, --command=COMMANDS -- Specifies a command from the interactive console to be executed.
 
 ## Investigate PDF in interative mode
 
-Normally an analyst would like to interact with the parsed PDF in order to perform further investigation (option -i); hence, mpeepdf is often used with "fli"
+Normally an analyst would like to interact with the parsed PDF in order to perform further investigation (option -i); hence, mpeepdf is often used with "fli". This section aims to show commonn commands used when analysing a malicious PDF. The exhausted list can be found in [All Commands](https://github.com/Tholep/mpeepdf/wiki/All-Commands).
 
 Example: mpeepdf.py -fl test.pdf
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_interactive.jpeg)
+
+**info** command: to show the same output as you first run mpeepdf. This is useful
+
+**tree**
+
+**offset**
+
+**object**
+
+**rawobject**
+
+**stream**
+
+**rawstream**
+
+**extract**
+
+**set**
+
+**>,>>,$> and $>>**
+
+**xor**
+
+
+
+## Javascript analysis
