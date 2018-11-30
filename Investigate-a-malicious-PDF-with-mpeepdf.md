@@ -59,50 +59,50 @@ Example: **mpeepdf.py -fli test.pdf**
 ![Run mpeepdf in interactive mode](images/mpeepdf_interactive.jpeg)
 
 
-**info** command: to show the same output as you first run mpeepdf which highly all interesting elements and may require some further investigation. This is also useful when one need to show back the main info after wandering around.
+- **info** command: to show the same output as you first run mpeepdf which highly all interesting elements and may require some further investigation. This is also useful when one need to show back the main info after wandering around.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_info.jpeg)
 
 
-**tree** command: is useful as it shows relationship between objects/streams. For example, if a parent object is /AA and a child is /JS, then there is a high chance that Javascript will be executed once the PDF is open.
+- **tree** command: is useful as it shows relationship between objects/streams. For example, if a parent object is /AA and a child is /JS, then there is a high chance that Javascript will be executed once the PDF is open.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_tree.jpeg)
 
-**offsets** command: shows how each object physically located in a PDF.
+- **offsets** command: shows how each object physically located in a PDF.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_offsets.jpeg)
 
-**object** command: once identified intersting objects for analysing, "object" is the most use command to review decoded content of an object
+- **object** command: once identified intersting objects for analysing, "object" is the most use command to review decoded content of an object
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_object.jpeg)
 
-**rawobject** command: same as "object" but to show raw data.
+- **rawobject** command: same as "object" but to show raw data.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_rawobject.jpeg)
 
-**stream** command: similar to "object", it shows decode content of a stream.
+- **stream** command: similar to "object", it shows decode content of a stream.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_stream.jpeg)
 
-**rawstream** command: to show raw content of a stream.
+- **rawstream** command: to show raw content of a stream.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_rawstream.jpeg)
 
-**extract** command: to extract uri, javascript found in a PDF. Also it can extract url (found in shellcode if found) and analysed javascript code (it may contain multi stages)
+- **extract** command: to extract uri, javascript found in a PDF. Also it can extract url (found in shellcode if found) and analysed javascript code (it may contain multi stages)
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_extract.jpeg)
 
-**set and show** command: to assign a value to a varible and show it.
+- **set and show** command: to assign a value to a varible and show it.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_extract.jpeg)
 
-**>,>>** are to use extract/append value to a file. Similarly **$> and $>>** are to use extract/append value to a variable.
+- **>,>>** are to use extract/append value to a file. Similarly **$> and $>>** are to use extract/append value to a variable.
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_extracttofile.jpeg)
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_extracttovariable.jpeg)
 
-**xor** command
+- **xor** command
 
 
 ## Javascript analysis
