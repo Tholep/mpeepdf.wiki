@@ -2,7 +2,7 @@
 ## Usage:
 mpeepdf.py [option] PDFFile
 
-Example: mpeepdf.py -fl test.pdf
+Example: **mpeepdf.py -fl test.pdf**
 
 ![Run mpeepdf](images/mpeepdf_fl_option.jpeg)
 
@@ -16,7 +16,7 @@ mpeepdf may take from few seconds to minutes to parse a PDF depending on its siz
 
 Notably, mpeepdf can export the output to multiple formats, namely JSON, XML and HTML.
 
-Example: mpeepdf.py -fl -w test.html test.pdf
+Example: **mpeepdf.py -fl -w test.html test.pdf**
 
 ![Run mpeepdf](images/mpeepdf_export_html.jpeg)
 
@@ -54,32 +54,55 @@ Example: mpeepdf.py -fl -w test.html test.pdf
 
 Normally an analyst would like to interact with the parsed PDF in order to perform further investigation (option -i); hence, mpeepdf is often used with "fli". This section aims to show commonn commands used when analysing a malicious PDF. The exhausted list can be found in [All Commands](https://github.com/Tholep/mpeepdf/wiki/All-Commands).
 
-Example: mpeepdf.py -fl test.pdf
+Example: **mpeepdf.py -fli test.pdf**
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_interactive.jpeg)
 
-**info** command: to show the same output as you first run mpeepdf. This is useful
 
-**tree**
+**info** command: to show the same output as you first run mpeepdf which highly all interesting elements and may require some further investigation. This is also useful when one need to show back the main info after wandering around.
 
-**offset**
+![Run mpeepdf in interactive mode](images/mpeepdf_info.jpeg)
 
-**object**
 
-**rawobject**
+**tree** command: is useful as it shows relationship between objects/streams. For example, if a parent object is /AA and a child is /JS, then there is a high chance that Javascript will be executed once the PDF is open.
 
-**stream**
+![Run mpeepdf in interactive mode](images/mpeepdf_tree.jpeg)
 
-**rawstream**
+**offsets** command: shows how each object physically located in a PDF.
 
-**extract**
+![Run mpeepdf in interactive mode](images/mpeepdf_offsets.jpeg)
 
-**set**
+**object** command: once identified intersting objects for analysing, "object" is the most use command to review decoded content of an object
 
-**>,>>,$> and $>>**
+![Run mpeepdf in interactive mode](images/mpeepdf_object.jpeg)
 
-**xor**
+**rawobject** command: same as "object" but to show raw data.
 
+![Run mpeepdf in interactive mode](images/mpeepdf_rawobject.jpeg)
+
+**stream** command: similar to "object", it shows decode content of a stream.
+
+![Run mpeepdf in interactive mode](images/mpeepdf_stream.jpeg)
+
+**rawstream** command: to show raw content of a stream.
+
+![Run mpeepdf in interactive mode](images/mpeepdf_rawstream.jpeg)
+
+**extract** command: to extract uri, javascript found in a PDF. Also it can extract url (found in shellcode if found) and analysed javascript code (it may contain multi stages)
+
+![Run mpeepdf in interactive mode](images/mpeepdf_extract.jpeg)
+
+**set and show** command: to assign a value to a varible and show it.
+
+![Run mpeepdf in interactive mode](images/mpeepdf_extract.jpeg)
+
+**>,>>** are to use extract/append value to a file. Similarly **$> and $>>** are to use extract/append value to a variable.
+
+![Run mpeepdf in interactive mode](images/mpeepdf_extracttofile.jpeg)
+
+![Run mpeepdf in interactive mode](images/mpeepdf_extracttovariable.jpeg)
+
+**xor** command
 
 
 ## Javascript analysis
