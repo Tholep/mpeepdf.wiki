@@ -132,7 +132,7 @@ Example: **mpeepdf.py -fli test.pdf**
 
 - **js_unpack** command: adopts the [JSUnpack](https://github.com/urule99/jsunpack-n)'s approach. It uses the V8 Javascript intepreter directly since V8 provides some benefits over PyV8. In principle, it is similar to "js_analyse"; however, it enriches the analysed code by PDF's metadata, annotation (to provide return for getAnnot() and getAnnots() function) and fields in XML (if the script in the analysed object is contained in an XML. /XFA and /Acroform may contains Javascript in an embedded XML). Furthermore, it evaluates all Javascript codes with multiple **app.viewerVersion** (some JavaScripts only work in a certain Adobe version, currently, mpeepdf evaluates over three main versions: 9.0, 10.0 and 11.0. These versions are configurable). The outcome of this command is stages of Javascript codes, unescaped bytes, URLS. **Note**: This command is run to every Javascript codes found in a PDF (same as "js_analyse"). It is recommended to use -w (for html) or -j (for json) or -x (for xml) option which export results in a specified format.
 
-e.g. **js_unpack object 1** and the result looks as in figures below:
+e.g. **js_unpack object 1** and the result looks as in figures below. (For the sake of brevity, results are shortened)
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack1.jpeg)
 ![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack2.jpeg)
