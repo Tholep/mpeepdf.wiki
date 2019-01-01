@@ -77,4 +77,5 @@ mpeepdf is a **Python tool to explore PDF files** which provides security analys
   * Adop YAML to store all configuration
   * Build a web server
   * Support Flash analysis
-  
+  * Support other common de-ofruscation technique a part from XOR (cunrretly only support XOR via xor_search_pe)
+  * Support Shellcode search
