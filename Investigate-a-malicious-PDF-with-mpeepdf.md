@@ -108,6 +108,7 @@ the command above returns an interactive shell where an analyst can examine all 
 - **>,>>** are to use extract/append value to a **file**. 
 
     ![Run mpeepdf in interactive mode](images/mpeepdf_extracttofile.jpeg)
+
 - **$> and $>>** are to use extract/append value to a **variable**.
 
     ![Run mpeepdf in interactive mode](images/mpeepdf_extracttovariable.jpeg)
@@ -120,31 +121,31 @@ the command above returns an interactive shell where an analyst can examine all 
 
 - **js_code** command: is to show found javascript code. In the figure below, object 1 contains Javascript; hence, the command **js_code 1** will display JS embedded.
 
-![Run mpeepdf in interactive mode](images/mpeepdf_js_code.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_code.jpeg)
 
 - **js_eval** command: Executes the Javascript code stored in the specified variable, file or object
 
-![Run mpeepdf in interactive mode](images/mpeepdf_js_eval.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_eval.jpeg)
 
 - **js_beautiful** command: is useful to beautifulize obfruscated Javascripts. It is especially useful when considering Javascript from external sources (js_code internally also uses js_beautiful)
 
-![Run mpeepdf in interactive mode](images/mpeepdf_js_beautiful.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_beautiful.jpeg)
 
 - **js_unescaped** command: is to unescapes especaped bytes
 
-![Run mpeepdf in interactive mode](images/mpeepdf_js_unescaped.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_unescaped.jpeg)
 
 - **js_analyse** command: use a wrapper of v8 Javascript intepreter, PyV8. It overwrite the "eval" method to only print out provided decoded script (next stage script), then "js_analyse" repeatly evaluate the next-stage script till no further-stage found and print all next JS stages as well as found unescaped bytes and URLs. However, this function doesn't take data from parts of the PDF to enrich its evaluation.
 
-![Run mpeepdf in interactive mode](images/mpeepdf_js_analyse1.jpeg)
-![Run mpeepdf in interactive mode](images/mpeepdf_js_analyse2.jpeg)
-![Run mpeepdf in interactive mode](images/mpeepdf_js_analyse3.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_analyse1.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_analyse2.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_analyse3.jpeg)
 
 - **js_unpack** command: adopts the [JSUnpack](https://github.com/urule99/jsunpack-n)'s approach. It uses the V8 Javascript intepreter directly since V8 provides some benefits over PyV8. In principle, it is similar to "js_analyse"; however, it enriches the analysed code by PDF's metadata, annotation (to provide return for getAnnot() and getAnnots() function) and fields in XML (if the script in the analysed object is contained in an XML. /XFA and /Acroform may contains Javascript in an embedded XML). Furthermore, it evaluates all Javascript codes with multiple **app.viewerVersion** (some JavaScripts only work in a certain Adobe version, currently, mpeepdf evaluates over three main versions: 9.0, 10.0 and 11.0. These versions are configurable). The outcome of this command is stages of Javascript codes, unescaped bytes, URLS. **Note**: This command is run to every Javascript codes found in a PDF (same as "js_analyse"). It is recommended to use -w (for html) or -j (for json) or -x (for xml) option which export results in a specified format.
 
 e.g. **js_unpack object 1** and the result looks as in figures below. (For the sake of brevity, results are shortened)
 
-![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack1.jpeg)
-![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack2.jpeg)
-![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack3.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack1.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack2.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_js_unpack3.jpeg)
 
