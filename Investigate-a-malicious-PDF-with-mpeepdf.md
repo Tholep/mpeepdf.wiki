@@ -105,9 +105,10 @@ the command above returns an interactive shell where an analyst can examine all 
 
     ![Run mpeepdf in interactive mode](images/mpeepdf_extract.jpeg)
 
-- **>,>>** are to use extract/append value to a file. Similarly **$> and $>>** are to use extract/append value to a variable.
+- **>,>>** are to use extract/append value to a **file**. 
 
     ![Run mpeepdf in interactive mode](images/mpeepdf_extracttofile.jpeg)
+- **$> and $>>** are to use extract/append value to a **variable**.
 
     ![Run mpeepdf in interactive mode](images/mpeepdf_extracttovariable.jpeg)
 
