@@ -59,16 +59,18 @@ Example: **mpeepdf.py -fl -w test.html test.pdf**
 
 ## Investigate PDF in interative mode
 
-Normally an analyst would like to interact with the parsed PDF in order to perform further investigation (option -i); hence, mpeepdf is often used with "fli". This section aims to show commonn commands used when analysing a malicious PDF. The exhausted list can be found in [All Commands](https://github.com/Tholep/mpeepdf/wiki/All-Commands).
+Normally an analyst would like to interact with the parsed PDF in order to perform further investigation (**option -i**); hence, mpeepdf is often used with **"-fli"**. This section aims to show commonn commands used when analysing a malicious PDF. The exhausted list can be found in [All Commands](https://github.com/jesparza/peepdf/wiki/Commands).
 
 Example: **mpeepdf.py -fli test.pdf**
+
+the command above returns an interactive shell where an analyst can examine all PDF contents, metadata and analysis information
 
 ![Run mpeepdf in interactive mode](images/mpeepdf_interactive.jpeg)
 
 
 - **info** command: to show the same output as you first run mpeepdf which highly all interesting elements and may require some further investigation. This is also useful when one need to show back the main info after wandering around.
 
-![Run mpeepdf in interactive mode](images/mpeepdf_info.jpeg)
+    ![Run mpeepdf in interactive mode](images/mpeepdf_info.jpeg)
 
 
 - **tree** command: is useful as it shows relationship between objects/streams. For example, if a parent object is /AA and a child is /JS, then there is a high chance that Javascript will be executed once the PDF is open.
