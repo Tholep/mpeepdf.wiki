@@ -13,11 +13,11 @@ mpeepdf's output provides all basic metadata as well as advanced analysis inform
 
 **Note:** 
     
-    * If you see the warning of PyV8 and pylibemu not installed, mpeepdf can't analyse Javascript code and shellcode respectively
+* If you see the warning of PyV8 and pylibemu not installed, mpeepdf can't analyse Javascript code and shellcode respectively
 
-    * Since malicious PDFs may not strictly follow standard format, it is highly recommended to always use mpeepdf with **option "-fl"** which will ignore errors while parsing a PDF.
+* Since malicious PDFs may not strictly follow standard format, it is highly recommended to always use mpeepdf with **option "-fl"** which will ignore errors while parsing a PDF.
 
-    * mpeepdf may take from few seconds to minutes to parse a PDF depending on its size. If it takes too long (it may due to automatic Javascript analysis), you can add option "-m" to disable automatic JS analysis.
+* mpeepdf may take from few seconds to minutes to parse a PDF depending on its size. If it takes too long (it may due to automatic Javascript analysis), you can add option "-m" to disable automatic JS analysis.
 
 **Export**
 
