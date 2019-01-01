@@ -29,7 +29,7 @@ Example: **mpeepdf.py -fl -w test.html test.pdf**
 
 **All options:**
 
-* -h, --help -- show this help message and exit
+* **-h, --help** -- show this help message and exit
 
 * -i, --interactive -- Sets console mode.
 
